@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dotenv
+aiohttp
+langchain
+langchain-community
+langchain-huggingface
+groq
+pymongo
+
+#faiss-cpu legacy used for vector store
+sentence-transformers
+
