@@ -199,6 +199,8 @@ This project demonstrates a complete end-to-end RAG system integrated with Disco
 ---
 ### 4. **Screenshots Section:**
 
+data/docs/screenshots section
+
 ### Discord Bot Response
 
 ![Discord Bot Response Screen Shot](docs/discord_bot.png)
