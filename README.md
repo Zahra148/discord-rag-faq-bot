@@ -159,7 +159,6 @@ LLM_Key=your_llm_key
 MONGO_URI=your_mongo_uri
 BACKEND_URL=http://localhost:8000
 ```
-On Render, set the same variables in the dashboard instead of .env.
 
 ## Docker Deployment
 
@@ -174,8 +173,6 @@ docker build -t discord-rag-backend .
 ```bash
 docker run -p 8000:8000 --env-file .env discord-rag-backend
 ```
-Render will run python run.py automatically. Ensure environment variables are configured.
-
 ---
 
 ## Future Improvements
